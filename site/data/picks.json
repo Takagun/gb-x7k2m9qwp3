@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28T13:30:34+09:00",
- "odds_asof": "13:30",
+ "updated_at": "2026-11-28T14:14:33+09:00",
+ "odds_asof": "14:14",
  "picks": [
   {
    "race_id": "202605050703",
@@ -175,19 +175,21 @@
   {
    "race_id": "202608050710",
    "horse_number": 4,
-   "odds_win": 19.8,
+   "odds_win": 21.8,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
+   "day_weight": 504,
    "entered_band_at": "2026-11-28T13:30:34+09:00"
   },
   {
    "race_id": "202608050710",
    "horse_number": 6,
-   "odds_win": 37.7,
+   "odds_win": 43.4,
    "tier": "watch",
    "excluded_reason": [],
    "form_missing": false,
+   "day_weight": 448,
    "entered_band_at": "2026-11-28T13:30:34+09:00"
   },
   {
@@ -198,50 +200,56 @@
    "excluded_reason": [
     "extend"
    ],
-   "form_missing": false
+   "form_missing": false,
+   "day_weight": 478
   },
   {
    "race_id": "202608050710",
    "horse_number": 8,
-   "odds_win": 24.0,
+   "odds_win": 27.8,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
+   "day_weight": 500,
    "entered_band_at": "2026-11-28T13:30:34+09:00"
   },
   {
    "race_id": "202608050710",
    "horse_number": 10,
-   "odds_win": 22.6,
+   "odds_win": 26.7,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
+   "day_weight": 490,
    "entered_band_at": "2026-11-28T13:30:34+09:00"
   },
   {
    "race_id": "202608050710",
    "horse_number": 12,
-   "odds_win": 13.3,
+   "odds_win": 13.6,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
+   "day_weight": 494,
    "entered_band_at": "2026-11-28T13:30:34+09:00"
   },
   {
    "race_id": "202608050710",
    "horse_number": 13,
-   "odds_win": 5.8,
+   "odds_win": 5.7,
    "tier": null,
    "excluded_reason": [],
-   "form_missing": false
+   "form_missing": false,
+   "day_weight": 488
   },
   {
    "race_id": "202608050710",
    "horse_number": 15,
-   "odds_win": 4.3,
+   "odds_win": 4.5,
    "tier": null,
    "excluded_reason": [],
-   "form_missing": false
+   "form_missing": false,
+   "day_weight": 466
   }
  ]
 }
