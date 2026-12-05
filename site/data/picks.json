@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T13:03:16+09:00",
- "odds_asof": "13:03",
+ "updated_at": "2026-12-05T13:55:54+09:00",
+ "odds_asof": "13:55",
  "picks": [
   {
    "race_id": "202609050104",
@@ -32,7 +32,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 3,
-   "odds_win": 27.2,
+   "odds_win": 26.5,
    "tier": null,
    "excluded_reason": [
     "extend"
@@ -42,7 +42,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 4,
-   "odds_win": 25.7,
+   "odds_win": 25.5,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
@@ -51,7 +51,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 5,
-   "odds_win": 8.9,
+   "odds_win": 9.1,
    "tier": null,
    "excluded_reason": [],
    "form_missing": false
@@ -59,7 +59,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 6,
-   "odds_win": 16.8,
+   "odds_win": 18.4,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
@@ -68,7 +68,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 7,
-   "odds_win": 31.8,
+   "odds_win": 31.4,
    "tier": null,
    "excluded_reason": [
     "extend"
@@ -78,7 +78,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 9,
-   "odds_win": 9.7,
+   "odds_win": 9.2,
    "tier": null,
    "excluded_reason": [
     "extend"
@@ -88,7 +88,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 10,
-   "odds_win": 105.4,
+   "odds_win": 116.3,
    "tier": null,
    "excluded_reason": [],
    "form_missing": false
@@ -96,7 +96,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 11,
-   "odds_win": 12.4,
+   "odds_win": 11.5,
    "tier": "core",
    "excluded_reason": [],
    "form_missing": false,
@@ -105,7 +105,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 12,
-   "odds_win": 199.8,
+   "odds_win": 203.6,
    "tier": null,
    "excluded_reason": [],
    "form_missing": false
@@ -113,7 +113,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 14,
-   "odds_win": 7.8,
+   "odds_win": 7.9,
    "tier": null,
    "excluded_reason": [
     "long_layoff"
@@ -123,7 +123,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 15,
-   "odds_win": 6.2,
+   "odds_win": 6.0,
    "tier": null,
    "excluded_reason": [],
    "form_missing": false
@@ -131,7 +131,7 @@
   {
    "race_id": "202609050111",
    "horse_number": 18,
-   "odds_win": 54.7,
+   "odds_win": 55.7,
    "tier": null,
    "excluded_reason": [],
    "form_missing": false
