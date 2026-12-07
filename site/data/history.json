@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-08-03T21:40:47+09:00",
+ "updated_at": "2026-12-07T15:35:56+09:00",
  "entries": [
   {
    "race_id": "202602011101",
@@ -3043,6 +3043,224 @@
    "odds_app": 19.1,
    "odds_final": 19.1,
    "finish_position": 6
+  },
+  {
+   "race_id": "202609050104",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 4,
+   "distance": 1800,
+   "horse_number": 2,
+   "horse_name": "フィネスブレード",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 1.7,
+   "odds_final": 1.7,
+   "finish_position": 2
+  },
+  {
+   "race_id": "202609050104",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 4,
+   "distance": 1800,
+   "horse_number": 3,
+   "horse_name": "サイモンジェセル",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 188.0,
+   "odds_final": 188.0,
+   "finish_position": 8
+  },
+  {
+   "race_id": "202609050104",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 4,
+   "distance": 1800,
+   "horse_number": 5,
+   "horse_name": "ジーティーギャング",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 4.0,
+   "odds_final": 4.0,
+   "finish_position": 7
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 3,
+   "horse_name": "ファーヴェント",
+   "tier": null,
+   "excluded_reason": [
+    "extend"
+   ],
+   "odds_app": 14.9,
+   "odds_final": 14.9,
+   "finish_position": 5
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 4,
+   "horse_name": "メイショウハチコウ",
+   "tier": "watch",
+   "excluded_reason": [],
+   "odds_app": 30.7,
+   "odds_final": 30.7,
+   "finish_position": 15
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 5,
+   "horse_name": "レディネス",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 9.3,
+   "odds_final": 9.3,
+   "finish_position": 1
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 6,
+   "horse_name": "レガーロデルシエロ",
+   "tier": "core",
+   "excluded_reason": [],
+   "odds_app": 27.9,
+   "odds_final": 27.9,
+   "finish_position": 12
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 7,
+   "horse_name": "キープカルム",
+   "tier": null,
+   "excluded_reason": [
+    "extend"
+   ],
+   "odds_app": 34.4,
+   "odds_final": 34.4,
+   "finish_position": 4
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 9,
+   "horse_name": "デビットバローズ",
+   "tier": null,
+   "excluded_reason": [
+    "extend"
+   ],
+   "odds_app": 8.4,
+   "odds_final": 8.4,
+   "finish_position": 10
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 10,
+   "horse_name": "ヤマニンブークリエ",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 178.6,
+   "odds_final": 178.6,
+   "finish_position": 3
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 11,
+   "horse_name": "ガイアメンテ",
+   "tier": "core",
+   "excluded_reason": [],
+   "odds_app": 15.7,
+   "odds_final": 15.7,
+   "finish_position": 8
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 12,
+   "horse_name": "ロングラン",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 383.9,
+   "odds_final": 383.9,
+   "finish_position": 17
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 14,
+   "horse_name": "ロードデルレイ",
+   "tier": null,
+   "excluded_reason": [
+    "long_layoff"
+   ],
+   "odds_app": 7.1,
+   "odds_final": 7.1,
+   "finish_position": 6
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 15,
+   "horse_name": "サトノシャイニング",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 5.5,
+   "odds_final": 5.5,
+   "finish_position": 7
+  },
+  {
+   "race_id": "202609050111",
+   "date": "2026-12-05",
+   "venue_name": "阪神",
+   "race_number": 11,
+   "distance": 1800,
+   "horse_number": 18,
+   "horse_name": "サフィラ",
+   "tier": null,
+   "excluded_reason": [],
+   "odds_app": 93.8,
+   "odds_final": 93.8,
+   "finish_position": 14
   }
  ]
 }
