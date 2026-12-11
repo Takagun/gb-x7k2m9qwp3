@@ -1,223 +1,303 @@
 {
- "generated_at": "2026-12-05T05:06:37+09:00",
+ "generated_at": "2026-12-11T14:44:22+09:00",
  "weekend": [
-  "2026-12-05",
-  "2026-12-06"
+  "2026-12-12",
+  "2026-12-13"
  ],
  "races": [
   {
-   "race_id": "202609050104",
-   "date": "2026-12-05",
+   "race_id": "202609050301",
+   "date": "2026-12-12",
    "venue_code": "09",
    "venue_name": "阪神",
-   "race_number": 4,
-   "post_time": "11:20",
+   "race_number": 1,
+   "post_time": "09:45",
    "surface": "芝",
    "distance": 1800,
    "race_name": "2歳未勝利",
    "chukyo_warning": false,
    "candidates": [
     {
-     "horse_number": 2,
-     "horse_id": "2024106537",
-     "horse_name": "フィネスブレード",
-     "sire_name": "ロードカナロア",
-     "stype": "JP",
-     "prev_distance": 1800,
-     "days_since_last": 13,
-     "prev_weight": 454,
-     "excluded_reason": [],
-     "form_missing": false
-    },
-    {
-     "horse_number": 3,
-     "horse_id": "2024105837",
-     "horse_name": "サイモンジェセル",
-     "sire_name": "イスラボニータ",
-     "stype": "JP",
-     "prev_distance": 2000,
-     "days_since_last": 77,
-     "prev_weight": 442,
-     "excluded_reason": [],
-     "form_missing": false
-    },
-    {
-     "horse_number": 5,
-     "horse_id": "2024106422",
-     "horse_name": "ジーティーギャング",
+     "horse_number": 8,
+     "horse_id": "2024100023",
+     "horse_name": "グランエール",
      "sire_name": "キタサンブラック",
      "stype": "JP",
-     "prev_distance": 2000,
-     "days_since_last": 62,
-     "prev_weight": 518,
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
      "excluded_reason": [],
-     "form_missing": false
+     "form_missing": true
+    },
+    {
+     "horse_number": 11,
+     "horse_id": "2024100738",
+     "horse_name": "ステラルーチェ",
+     "sire_name": "スワーヴリチャード",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 12,
+     "horse_id": "2024101768",
+     "horse_name": "ヒノトリ",
+     "sire_name": "サートゥルナーリア",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 13,
+     "horse_id": "2024102380",
+     "horse_name": "イーサンマリーン",
+     "sire_name": "スワーヴリチャード",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
     }
    ]
   },
   {
-   "race_id": "202609050111",
-   "date": "2026-12-05",
+   "race_id": "202609050302",
+   "date": "2026-12-12",
    "venue_code": "09",
    "venue_name": "阪神",
+   "race_number": 2,
+   "post_time": "10:15",
+   "surface": "芝",
+   "distance": 1400,
+   "race_name": "2歳未勝利",
+   "chukyo_warning": false,
+   "candidates": [
+    {
+     "horse_number": 1,
+     "horse_id": "2024102161",
+     "horse_name": "コメットサン",
+     "sire_name": "ビッグアーサー",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 5,
+     "horse_id": "2024101174",
+     "horse_name": "タナコクシテンホウ",
+     "sire_name": "アルアイン",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 12,
+     "horse_id": "2024100271",
+     "horse_name": "ゼットリバティ",
+     "sire_name": "シルバーステート",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    }
+   ]
+  },
+  {
+   "race_id": "202606050311",
+   "date": "2026-12-12",
+   "venue_code": "06",
+   "venue_name": "中山",
    "race_number": 11,
    "post_time": "15:30",
    "surface": "芝",
    "distance": 1800,
-   "race_name": "鳴尾記念",
+   "race_name": "常総S",
+   "chukyo_warning": false,
+   "candidates": [
+    {
+     "horse_number": 1,
+     "horse_id": "2022100781",
+     "horse_name": "ルールーリマ",
+     "sire_name": "キズナ",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 3,
+     "horse_id": "2021102246",
+     "horse_name": "テーオーダグラス",
+     "sire_name": "リアルスティール",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 4,
+     "horse_id": "2020103947",
+     "horse_name": "ホウオウムサシ",
+     "sire_name": "ドゥラメンテ",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 6,
+     "horse_id": "2021104326",
+     "horse_name": "ユキノロイヤル",
+     "sire_name": "ディーマジェスティ",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 7,
+     "horse_id": "2020104550",
+     "horse_name": "ワイドアラジン",
+     "sire_name": "ダイワメジャー",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 9,
+     "horse_id": "2023106846",
+     "horse_name": "カナルサンマルタン",
+     "sire_name": "リアルスティール",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 13,
+     "horse_id": "2022105442",
+     "horse_name": "ラブリージャブリー",
+     "sire_name": "ラブリーデイ",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    },
+    {
+     "horse_number": 16,
+     "horse_id": "2020106811",
+     "horse_name": "タイキラフター",
+     "sire_name": "ハーツクライ",
+     "stype": "JP",
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
+    }
+   ]
+  },
+  {
+   "race_id": "202609050312",
+   "date": "2026-12-12",
+   "venue_code": "09",
+   "venue_name": "阪神",
+   "race_number": 12,
+   "post_time": "16:00",
+   "surface": "芝",
+   "distance": 1800,
+   "race_name": "3歳以上2勝クラス",
    "chukyo_warning": false,
    "candidates": [
     {
      "horse_number": 3,
-     "horse_id": "2021104893",
-     "horse_name": "ファーヴェント",
-     "sire_name": "ハーツクライ",
+     "horse_id": "2022105032",
+     "horse_name": "エバーグルーヴ",
+     "sire_name": "ドゥラメンテ",
      "stype": "JP",
-     "prev_distance": 1600,
-     "days_since_last": 49,
-     "prev_weight": 510,
-     "excluded_reason": [
-      "extend"
-     ],
-     "form_missing": false
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
+     "excluded_reason": [],
+     "form_missing": true
     },
     {
      "horse_number": 4,
-     "horse_id": "2023102039",
-     "horse_name": "メイショウハチコウ",
-     "sire_name": "ロジャーバローズ",
+     "horse_id": "2022104883",
+     "horse_name": "オーケアニス",
+     "sire_name": "ロードカナロア",
      "stype": "JP",
-     "prev_distance": 2000,
-     "days_since_last": 54,
-     "prev_weight": 514,
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
      "excluded_reason": [],
-     "form_missing": false
+     "form_missing": true
     },
     {
      "horse_number": 5,
-     "horse_id": "2022104416",
-     "horse_name": "レディネス",
-     "sire_name": "スワーヴリチャード",
+     "horse_id": "2022106618",
+     "horse_name": "ジェルブロア",
+     "sire_name": "キズナ",
      "stype": "JP",
-     "prev_distance": 2000,
-     "days_since_last": 34,
-     "prev_weight": 494,
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
      "excluded_reason": [],
-     "form_missing": false
-    },
-    {
-     "horse_number": 6,
-     "horse_id": "2021105661",
-     "horse_name": "レガーロデルシエロ",
-     "sire_name": "ロードカナロア",
-     "stype": "JP",
-     "prev_distance": 1800,
-     "days_since_last": 62,
-     "prev_weight": 514,
-     "excluded_reason": [],
-     "form_missing": false
+     "form_missing": true
     },
     {
      "horse_number": 7,
-     "horse_id": "2021105119",
-     "horse_name": "キープカルム",
-     "sire_name": "ロードカナロア",
+     "horse_id": "2023107283",
+     "horse_name": "コニーアイランド",
+     "sire_name": "コントレイル",
      "stype": "JP",
-     "prev_distance": 1600,
-     "days_since_last": 49,
-     "prev_weight": 492,
-     "excluded_reason": [
-      "extend"
-     ],
-     "form_missing": false
-    },
-    {
-     "horse_number": 9,
-     "horse_id": "2019104878",
-     "horse_name": "デビットバローズ",
-     "sire_name": "ロードカナロア",
-     "stype": "JP",
-     "prev_distance": 1600,
-     "days_since_last": 49,
-     "prev_weight": 506,
-     "excluded_reason": [
-      "extend"
-     ],
-     "form_missing": false
-    },
-    {
-     "horse_number": 10,
-     "horse_id": "2022106611",
-     "horse_name": "ヤマニンブークリエ",
-     "sire_name": "キタサンブラック",
-     "stype": "JP",
-     "prev_distance": 1900,
-     "days_since_last": 14,
-     "prev_weight": 524,
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
      "excluded_reason": [],
-     "form_missing": false
+     "form_missing": true
     },
     {
-     "horse_number": 11,
-     "horse_id": "2021105808",
-     "horse_name": "ガイアメンテ",
-     "sire_name": "ドゥラメンテ",
+     "horse_number": 8,
+     "horse_id": "2022102532",
+     "horse_name": "ビッグデイメイク",
+     "sire_name": "リアルスティール",
      "stype": "JP",
-     "prev_distance": 1800,
-     "days_since_last": 42,
-     "prev_weight": 496,
+     "prev_distance": null,
+     "days_since_last": null,
+     "prev_weight": null,
      "excluded_reason": [],
-     "form_missing": false
-    },
-    {
-     "horse_number": 12,
-     "horse_id": "2018104708",
-     "horse_name": "ロングラン",
-     "sire_name": "ヴィクトワールピサ",
-     "stype": "JP",
-     "prev_distance": 1800,
-     "days_since_last": 62,
-     "prev_weight": 486,
-     "excluded_reason": [],
-     "form_missing": false
-    },
-    {
-     "horse_number": 14,
-     "horse_id": "2020100157",
-     "horse_name": "ロードデルレイ",
-     "sire_name": "ロードカナロア",
-     "stype": "JP",
-     "prev_distance": 2200,
-     "days_since_last": 538,
-     "prev_weight": 492,
-     "excluded_reason": [
-      "long_layoff"
-     ],
-     "form_missing": false
-    },
-    {
-     "horse_number": 15,
-     "horse_id": "2022101420",
-     "horse_name": "サトノシャイニング",
-     "sire_name": "キズナ",
-     "stype": "JP",
-     "prev_distance": 1800,
-     "days_since_last": 62,
-     "prev_weight": 504,
-     "excluded_reason": [],
-     "form_missing": false
-    },
-    {
-     "horse_number": 18,
-     "horse_id": "2021105541",
-     "horse_name": "サフィラ",
-     "sire_name": "ハーツクライ",
-     "stype": "JP",
-     "prev_distance": 2400,
-     "days_since_last": 62,
-     "prev_weight": 480,
-     "excluded_reason": [],
-     "form_missing": false
+     "form_missing": true
     }
    ]
   }
