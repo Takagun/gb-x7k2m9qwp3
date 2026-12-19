@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T11:52:59+09:00",
- "odds_asof": "11:52",
+ "updated_at": "2026-12-19T17:44:32+09:00",
+ "odds_asof": "17:44",
  "picks": [
   {
    "race_id": "202606050503",
@@ -35,19 +35,21 @@
   {
    "race_id": "202609050507",
    "horse_number": 11,
-   "odds_win": 9.2,
+   "odds_win": 4.6,
    "tier": null,
    "excluded_reason": [],
    "form_missing": true,
+   "day_weight": 480,
    "entered_band_at": "2026-12-19T10:53:57+09:00"
   },
   {
    "race_id": "202609050507",
    "horse_number": 16,
-   "odds_win": 70.7,
+   "odds_win": 85.1,
    "tier": null,
    "excluded_reason": [],
-   "form_missing": true
+   "form_missing": true,
+   "day_weight": 498
   }
  ]
 }
