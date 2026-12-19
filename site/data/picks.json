@@ -1,369 +1,53 @@
 {
- "updated_at": "2026-12-13T19:32:04+09:00",
- "odds_asof": "19:32",
+ "updated_at": "2026-12-19T10:53:57+09:00",
+ "odds_asof": "10:53",
  "picks": [
   {
-   "race_id": "202609050301",
-   "horse_number": 8,
-   "odds_win": 6.2,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 448
-  },
-  {
-   "race_id": "202609050301",
-   "horse_number": 11,
-   "odds_win": 407.3,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 420
-  },
-  {
-   "race_id": "202609050301",
-   "horse_number": 12,
-   "odds_win": 88.7,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 430
-  },
-  {
-   "race_id": "202609050301",
-   "horse_number": 13,
-   "odds_win": 8.0,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 424
-  },
-  {
-   "race_id": "202609050302",
-   "horse_number": 1,
-   "odds_win": 349.4,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 434
-  },
-  {
-   "race_id": "202609050302",
-   "horse_number": 5,
-   "odds_win": 81.7,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 470
-  },
-  {
-   "race_id": "202609050302",
-   "horse_number": 12,
-   "odds_win": 213.7,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 446
-  },
-  {
-   "race_id": "202606050311",
-   "horse_number": 1,
-   "odds_win": 11.9,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 422
-  },
-  {
-   "race_id": "202606050311",
-   "horse_number": 3,
-   "odds_win": 29.4,
-   "tier": "core",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 486,
-   "entered_band_at": "2026-12-12T21:08:26+09:00"
-  },
-  {
-   "race_id": "202606050311",
-   "horse_number": 4,
-   "odds_win": 114.0,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 452
-  },
-  {
-   "race_id": "202606050311",
+   "race_id": "202606050503",
    "horse_number": 6,
-   "odds_win": 26.5,
-   "tier": "core",
+   "odds_win": 5.8,
+   "tier": null,
    "excluded_reason": [],
    "form_missing": true,
-   "day_weight": 464,
-   "entered_band_at": "2026-12-12T21:08:26+09:00"
+   "day_weight": 500
   },
   {
-   "race_id": "202606050311",
-   "horse_number": 7,
-   "odds_win": 39.6,
-   "tier": "watch",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 488,
-   "entered_band_at": "2026-12-12T21:08:26+09:00"
-  },
-  {
-   "race_id": "202606050311",
+   "race_id": "202606050503",
    "horse_number": 9,
-   "odds_win": 1.9,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 458
-  },
-  {
-   "race_id": "202606050311",
-   "horse_number": 13,
-   "odds_win": 13.1,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 418
-  },
-  {
-   "race_id": "202606050311",
-   "horse_number": 16,
-   "odds_win": 91.6,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 520
-  },
-  {
-   "race_id": "202609050312",
-   "horse_number": 3,
-   "odds_win": 13.1,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 422
-  },
-  {
-   "race_id": "202609050312",
-   "horse_number": 4,
-   "odds_win": 36.7,
-   "tier": "watch",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 476,
-   "entered_band_at": "2026-12-12T21:08:26+09:00"
-  },
-  {
-   "race_id": "202609050312",
-   "horse_number": 5,
-   "odds_win": 10.4,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 430
-  },
-  {
-   "race_id": "202609050312",
-   "horse_number": 7,
-   "odds_win": 3.4,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 482
-  },
-  {
-   "race_id": "202609050312",
-   "horse_number": 8,
-   "odds_win": 307.5,
-   "tier": null,
-   "excluded_reason": [
-    "small"
-   ],
-   "form_missing": true,
-   "day_weight": 424
-  },
-  {
-   "race_id": "202606050409",
-   "horse_number": 1,
-   "odds_win": 48.1,
-   "tier": "watch",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 492,
-   "entered_band_at": "2026-12-13T18:53:49+09:00"
-  },
-  {
-   "race_id": "202606050409",
-   "horse_number": 6,
-   "odds_win": 7.0,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 474
-  },
-  {
-   "race_id": "202606050409",
-   "horse_number": 8,
-   "odds_win": 47.5,
-   "tier": "watch",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 454,
-   "entered_band_at": "2026-12-13T18:53:49+09:00"
-  },
-  {
-   "race_id": "202606050409",
-   "horse_number": 10,
-   "odds_win": 16.0,
-   "tier": "core",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 456,
-   "entered_band_at": "2026-12-13T18:53:49+09:00"
-  },
-  {
-   "race_id": "202606050409",
-   "horse_number": 11,
-   "odds_win": 3.8,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 492
-  },
-  {
-   "race_id": "202606050409",
-   "horse_number": 12,
-   "odds_win": 49.9,
+   "odds_win": 43.3,
    "tier": "watch",
    "excluded_reason": [],
    "form_missing": true,
    "day_weight": 450,
-   "entered_band_at": "2026-12-13T18:53:49+09:00"
+   "entered_band_at": "2026-12-19T10:53:57+09:00"
   },
   {
-   "race_id": "202606050409",
-   "horse_number": 14,
-   "odds_win": 4.8,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 456
-  },
-  {
-   "race_id": "202609050409",
-   "horse_number": 2,
-   "odds_win": 33.8,
-   "tier": "watch",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 442,
-   "entered_band_at": "2026-12-13T18:53:49+09:00"
-  },
-  {
-   "race_id": "202609050409",
-   "horse_number": 4,
-   "odds_win": 15.6,
-   "tier": "core",
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 502,
-   "entered_band_at": "2026-12-13T18:53:49+09:00"
-  },
-  {
-   "race_id": "202609050409",
-   "horse_number": 5,
-   "odds_win": 122.0,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 476
-  },
-  {
-   "race_id": "202609050409",
-   "horse_number": 6,
-   "odds_win": 2.1,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 530
-  },
-  {
-   "race_id": "202609050409",
-   "horse_number": 8,
-   "odds_win": 63.2,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 468
-  },
-  {
-   "race_id": "202606050412",
-   "horse_number": 3,
-   "odds_win": 84.2,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 534
-  },
-  {
-   "race_id": "202606050412",
-   "horse_number": 9,
-   "odds_win": 242.8,
-   "tier": null,
-   "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 482
-  },
-  {
-   "race_id": "202606050412",
-   "horse_number": 10,
-   "odds_win": 10.8,
+   "race_id": "202606050503",
+   "horse_number": 12,
+   "odds_win": 11.5,
    "tier": null,
    "excluded_reason": [
     "small"
    ],
    "form_missing": true,
-   "day_weight": 432
+   "day_weight": 430
   },
   {
-   "race_id": "202606050412",
-   "horse_number": 13,
-   "odds_win": 8.0,
-   "tier": null,
+   "race_id": "202609050507",
+   "horse_number": 11,
+   "odds_win": 11.1,
+   "tier": "core",
    "excluded_reason": [],
    "form_missing": true,
-   "day_weight": 512
+   "entered_band_at": "2026-12-19T10:53:57+09:00"
   },
   {
-   "race_id": "202606050412",
-   "horse_number": 14,
-   "odds_win": 7.0,
+   "race_id": "202609050507",
+   "horse_number": 16,
+   "odds_win": 74.0,
    "tier": null,
    "excluded_reason": [],
-   "form_missing": true,
-   "day_weight": 472
+   "form_missing": true
   }
  ]
 }
